@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Agro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="conteudo">
+        <h1>Agro Forte, Futuro Sustentável</h1>
+        <p>O equilíbrio entre produzir alimentos e proteger o meio ambiente.</p>
+        
+        <div class="pilares">
+            <div class="pilar">🌱 <b>Plantio Direto:</b> Protege o solo.</div>
+            <div class="pilar">🛰️ <b>Tecnologia:</b> Evita o desperdício de água.</div>
+            <div class="pilar">🔄 <b>ILPF:</b> Planta e cria gado na mesma área.</div>
+        </div>
+
+        <div class="simulador">
+            <h3>Simulador Ambiental</h3>
+            <label>Quantos hectares tem a fazenda?</label>
+            <input type="number" id="hectares" placeholder="Ex: 50">
+            <button id="btn-calcular">Calcular Impacto</button>
+
+            <div id="resultado">
+                <p>💧 <b>Água economizada:</b> <span id="res-agua">0</span> litros por ano.</p>
+                <p>📉 <b>CO₂ retido no solo:</b> <span id="res-carbono">0</span> kg por ano.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
